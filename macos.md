@@ -1,4 +1,4 @@
-# Accio Magic Mac 部署指南
+# Claude 安装与使用指南（Mac）
 
 适用于 macOS 13 或更新版本。Apple 芯片和 Intel Mac 使用同一个 ZIP。准备自己的 Claude 账号和可用 HTTP 或 SOCKS5 代理。Mac 版在终端中运行。
 

@@ -1,4 +1,4 @@
-# Accio Magic 客户部署指南
+# Claude 安装与使用指南（Windows）
 
 适用于 Windows x64。Accio Magic 使用客户已有的 HTTP 或 SOCKS5 代理，提供安装、激活、出口验证和 Claude 启动入口。请在**要部署的电脑**上打开 Codex，准备你的 Claude 账号和可用代理，并联系 Accio 发码人。网页版、桌面版和 Claude Code 可以按需选择。
 
